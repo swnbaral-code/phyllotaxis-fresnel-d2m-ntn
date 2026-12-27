@@ -1,21 +1,15 @@
-MIT License
+TRIPLE-LICENSE NOTICE — OPEN-SOURCE DEFENSIVE PUBLICATION (v4.1)
 
-Copyright (c) 2026 swnbaral-code
+Copyright (c) 2026 Aswini Baral
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+1. TECHNICAL DISCLOSURE & PRIOR ART TEXT (CC0 1.0 Universal):
+To the extent possible under law, the author has waived all copyright and related or neighboring rights to the technical disclosure text and concepts in this repository under CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/) to establish irrevocable global prior art.
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+2. HARDWARE & PHYSICAL DESIGNS (CERN-OHL-S v2):
+All antenna geometries, 2.5D Fresnel structures, back-cover assemblies, and satellite hardware designs are licensed under the CERN Open Hardware Licence Version 2 - Strongly Reciprocal (CERN-OHL-S v2: https://ohwr.org/cern_ohl_s_v2.txt).
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+3. SOFTWARE, CODE & SCRIPTS (MIT License):
+Permission is hereby granted, free of charge, to any person obtaining a copy of the software and associated scripts in this repository to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, subject to the following conditions:
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE WORK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY.
